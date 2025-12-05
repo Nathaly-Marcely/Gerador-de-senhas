@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="card">
+      <h1>Gerador de Senhas</h1>
+
+      <div class="output">
+        <input type="text" id="password" readonly>
+        <button id="copy">Copiar</button>
+        <button id="fav">★</button>
+      </div>
+
+      <div class="controls">
+        <label>Comprimento: <span id="lenValue">12</span></label>
+        <input type="range" id="length" min="4" max="40" value="12">
+
+        <div class="options">
+          <label><input type="checkbox" id="lower" checked> Minúsculas</label>
+          <label><input type="checkbox" id="upper" checked> Maiúsculas</label>
+          <label><input type="checkbox" id="numbers" checked> Números</label>
+          <label><input type="checkbox" id="symbols"> Símbolos</label>
+          <label><input type="checkbox" id="noAmb"> Remover ambíguos</label>
+        </div>
+
+        <div class="row">
+          <button id="generate">Gerar</button>
+          <div id="strength">Força: <span class="badge" id="badge">Média</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="panel">
+        <h2>Histórico</h2>
+        <ul id="history"></ul>
+        <button class="btn" id="copyAll">Copiar Tudo</button>
+        <button class="btn" id="clearHistory">Limpar Histórico</button>
+      </div>
+
+      <div class="panel">
+        <h2>Favoritos</h2>
+        <ul id="favorites"></ul>
+        <button class="btn" id="clearFavs">Limpar Favoritos</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
